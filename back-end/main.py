@@ -17,7 +17,7 @@ app = FastAPI(title="Speech-to-Text Backend")
 origins = [
     "http://localhost:3000",  # React dev server
     "http://127.0.0.1:3000",  # Another dev URL
-    "https://your-frontend.com",  # Production domain
+    "http://ec2-54-169-97-230.ap-southeast-1.compute.amazonaws.com:3000",  # Production domain
 ]
 
 app.add_middleware(
